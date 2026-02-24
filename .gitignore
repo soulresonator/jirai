@@ -1,0 +1,34 @@
+# Tắt tracking cho tất cả các file (Ignore everything)
+*
+
+# Bật tracking lại cho tất cả các thư mục để git có thể duyệt vào trong
+!*/
+
+# --- CÁC FILE ĐƯỢC PHÉP TRACKING ---
+# Mã nguồn C
+!*.c
+!*.h
+
+# Mã nguồn ngôn ngữ Jirai
+!*.jir
+!*.jirai
+
+# Các script cài đặt
+!*.sh
+
+# Tài liệu và cấu hình
+!*.md
+!Makefile
+!.gitignore
+
+# --- NGOẠI LỆ (TRƯỜNG HỢP CẦN IGNORE SAU KHI ĐÃ UNIGNORE) ---
+# Bỏ qua các file .c được sinh ra tự động trong thư mục test/
+test/*.c
+
+# Bỏ qua thư mục build của CMake
+build/
+
+# Bỏ qua các thư mục/file rác của hệ điều hành và IDE
+.DS_Store
+.vscode/
+.idea/

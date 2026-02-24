@@ -1,0 +1,102 @@
+# Mini Math Toolkit in Jirai
+
+# ---------- FUNCTIONS ----------
+
+func factorial(n: int) {
+    result: int
+    result = 1
+    
+    i: int
+    i = 1
+    
+    while (i <= n) {
+        result = result * i
+        i = i + 1
+    }
+    
+    return result
+}
+
+func power(base: float, exp: float) {
+    return base ^ exp
+}
+
+func sum_range(a: int, b: int) {
+    total: int
+    total = 0
+    
+    for (i in a:b) {
+        total = total + i
+    }
+    
+    return total
+}
+
+# ---------- MAIN ----------
+
+main {
+
+    print("=== Jirai Math Toolkit ===")
+
+    n = 5
+    print("Number n:")
+    print(n)
+
+    # Factorial
+    fact = factorial(n)
+    print("Factorial:")
+    print(fact)
+
+    # Sum range
+    total = sum_range(1, n)
+    print("Sum from 1 to n:")
+    print(total)
+
+    # Power
+    base = 2
+    exponent = 3
+    p = power(base, exponent)
+    print("Power result:")
+    print(p)
+
+    # Integer division and modulo
+    a = 17
+    b = 5
+    print("Integer division:")
+    print(a // b)
+
+    print("Modulo:")
+    print(a % b)
+
+    # Real division
+    print("Real division:")
+    print(a / b)
+
+    # Array usage
+    arr: array<int>
+
+    # (Assume compiler allocates fixed size internally, e.g., 5)
+    arr[1] = 10
+    arr[2] = 20
+    arr[3] = 30
+    arr[4] = 40
+    arr[5] = 50
+
+    print("Array values:")
+
+    for (i in 1:5) {
+        print(arr[i])
+    }
+
+    # If / elif / else demo
+    x = 10
+
+    if (x > 10) {
+        print("x is greater than 10")
+    } elif (x == 10) {
+        print("x equals 10")
+    } else {
+        print("x is less than 10")
+    }
+
+}
